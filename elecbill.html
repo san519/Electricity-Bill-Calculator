@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 Minute Makes</title>
+    <link href="images/fav.ico" rel="icon">
+<link href="css/bootstrap.min.css" rel="stylesheet">
+<script src="js/scriptselec.js"></script>
+
+<style>
+    .box {
+    
+    width: 600px;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    border: 1px solid #e0e0e0;
+    margin: 20px;
+    
+    
+    }
+   .center {
+    display: flex;
+    justify-content: center;
+    
+
+   }
+
+</style>
+</head>
+<body>
+    <section class="text-center center">
+        <div class="box">
+        <h3 class="p-2">Calculate Your Electricity Bill</h3>
+        <input class="m-2" type="number" placeholder="Unit Price" id="unitprice"/>
+    <br>
+        <input class="m-2" type="number" placeholder="Total Unit" id="totalunit"/>
+<br>
+        <button class="btn btn-dark btn-hover m-2" onclick="calcebill()">Total Bill</button>
+        <button class="btn btn-dark btn-hover m-2" onclick="swap()">Swap</button>
+
+        </div>
+    </section>
+</body>
+</html>
